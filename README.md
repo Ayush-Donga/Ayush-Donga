@@ -10,7 +10,7 @@ Currently focused on:
 🔄 Distributed Systems
 
 ## About Me
-With 7+ years of experience in software engineering, I help companies build modern SaaS platforms, cloud-native applications, and AI-powered workflows.
+With 8+ years of experience in software engineering, I help companies build modern SaaS platforms, cloud-native applications, and AI-powered workflows.
 I work at the intersection of:
 • AI-Assisted Software Development • Full Stack Engineering • Microservices Architecture • Workflow Automation • Developer Productivity
 I use Claude Code daily for architecture planning, implementation, debugging, testing, and system design.
